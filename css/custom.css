@@ -1,0 +1,58 @@
+/* change brand name font */
+.navbar-brand{
+font-family: 'Ubuntu', sans-serif;
+font-size: 2em;
+font-weight: bold;
+}
+/* change navigation color*/
+.navbar #mymenu .custom-nav .nav-item a{
+    color: #fff;
+}
+.navbar #mymenu .custom-nav .nav-item a:hover{
+    color: #f0aab1;}
+/*Make header responsive*/
+.back-image{
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    min-height: 90vh;
+    border-radius: 0px;
+    margin-top: 74px;
+
+}
+/*headeer image sub title*/
+.font-italic{
+    font-size: 24px;
+}
+/* Margin for welcome to osms*/
+.mainHeading{
+    margin-top: 75px;
+}
+/**/
+@media only screen and (max-width 600px){
+.myclass{
+    margin-top: 350px;
+    text-align: center;
+}
+}
+.fi-color{
+    color: #dc3545;
+}
+.fi-color:hover{
+    color: #e994a2;
+}
+a{
+    color: #000;
+}
+.active{
+    color: #fff;
+    background-color: #dc3545;
+}
+a:hover{
+    color: #f26571;
+}
+.image1 {
+    border-radius: 70px !important;
+    width: 80px !important;
+    height: 80px !important;
+}
